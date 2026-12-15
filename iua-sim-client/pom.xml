@@ -8,6 +8,9 @@
 
     <properties>
         <compiler-plugin.version>3.14.1</compiler-plugin.version>
+        <quarkus.container-image.build>false</quarkus.container-image.build>
+        <quarkus.container-image.group>gazelle-snapshot</quarkus.container-image.group>
+        <quarkus.container-image.registry>rg.fr-par.scw.cloud</quarkus.container-image.registry>
         <maven.compiler.release>25</maven.compiler.release>
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
         <project.reporting.outputEncoding>UTF-8</project.reporting.outputEncoding>
@@ -18,12 +21,6 @@
         <surefire-plugin.version>3.5.4</surefire-plugin.version>
     </properties>
 
-
-    <parent>
-        <groupId>net.ihe.gazelle</groupId>
-        <artifactId>factory-bom-jdk21-quarkus-3-27</artifactId>
-        <version>1.1.1</version>
-    </parent>
 
     <dependencyManagement>
         <dependencies>
