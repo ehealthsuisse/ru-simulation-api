@@ -35,7 +35,7 @@ public class IUAClientSimulationService implements SimulationService, Simulation
     private static final Logger LOG = Logger.getLogger(IUAClientSimulationService.class);
 
     public static final String CLIENT_CREDENTIAL_SEQUENCE_ID = "Client Credential Flow";
-    public static final String AUTHORIZATION_CODE_SEQUENCE_ID = "0064e130-cf31-40f5-ad62-163af639b360";
+    public static final String AUTHORIZATION_CODE_SEQUENCE_ID = "Authorization Code Flow";
 
     @ConfigProperty(name = "redirectUri")
     String redirectUri;
